@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-27T16:50:47.646770+00:00",
+  "updatedAt": "2026-12-27T21:16:54.428492+00:00",
   "items": [
+    {
+      "title": "De retour sur Brawl Stars !",
+      "url": "https://www.youtube.com/watch?v=JHmhOi0LLs4",
+      "thumbnail": "https://i.ytimg.com/vi/JHmhOi0LLs4/hqdefault.jpg",
+      "published": "2026-12-27T20:10:08+00:00",
+      "channel": "FuzeIII",
+      "sourceType": "Créateur",
+      "kind": "Vidéo"
+    },
     {
       "title": "J'ai 48h pour Sauver mon serveur Minecraft de la faillite",
       "url": "https://www.youtube.com/watch?v=w9Y4DlCKnGY",
@@ -99,15 +108,6 @@
       "channel": "FuzeIII",
       "sourceType": "Créateur",
       "kind": "Vidéo"
-    },
-    {
-      "title": "On découvre la Nouvelle Version de Paladium ! (V13: Badlands)",
-      "url": "https://www.youtube.com/watch?v=Mfbe6F5Dluc",
-      "thumbnail": "https://i.ytimg.com/vi/Mfbe6F5Dluc/hqdefault.jpg",
-      "published": "2026-11-27T21:16:56+00:00",
-      "channel": "FuzeIII",
-      "sourceType": "Créateur",
-      "kind": "Paladium"
     }
   ]
 }
