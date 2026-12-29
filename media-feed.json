@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-28T19:52:20.069495+00:00",
+  "updatedAt": "2026-12-29T02:49:36.411733+00:00",
   "items": [
+    {
+      "title": "Mon chien dans le jeu #ad",
+      "url": "https://www.youtube.com/watch?v=vXcfc3y3CLA",
+      "thumbnail": "https://i.ytimg.com/vi/vXcfc3y3CLA/hqdefault.jpg",
+      "published": "2026-12-28T21:46:46+00:00",
+      "channel": "FuzeIII",
+      "sourceType": "Créateur",
+      "kind": "Vidéo"
+    },
     {
       "title": "Un jeu Ultra Addictif où tu dois construire des Routes",
       "url": "https://www.youtube.com/watch?v=woMdao7HIdI",
@@ -96,15 +105,6 @@
       "url": "https://www.youtube.com/watch?v=TThHMHn_34s",
       "thumbnail": "https://i.ytimg.com/vi/TThHMHn_34s/hqdefault.jpg",
       "published": "2026-11-29T19:31:55+00:00",
-      "channel": "FuzeIII",
-      "sourceType": "Créateur",
-      "kind": "Vidéo"
-    },
-    {
-      "title": "J'ai testé des Tactiques Militaires de vrais pays dans les jeux (est-ce que ça marche ?)",
-      "url": "https://www.youtube.com/watch?v=S78iP1cii0w",
-      "thumbnail": "https://i.ytimg.com/vi/S78iP1cii0w/hqdefault.jpg",
-      "published": "2026-11-29T14:51:40+00:00",
       "channel": "FuzeIII",
       "sourceType": "Créateur",
       "kind": "Vidéo"
